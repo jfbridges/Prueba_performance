@@ -1,0 +1,38 @@
+elaborado por : Juan Puentes
+
+Se realizo prueba al endpoint/sistema solicitado donde inicialmente se investiga el sistema, se determina su estado actual de servicio y se procede a parametrizar usando herramienta JMETER previamente instalada.
+Se adiciona aserción para determinar respuestas válidas para un status ex:201
+Se adiciona valores de tiempo de respuesta según solicitud
+
+
+1. Resumen de Ejecución (KPIs Principales)
+•	Total de Muestras: 200 peticiones.
+•	Tiempo Medio (Average): 322 ms.
+•	Percentil 90 (90% Line): 361 ms.
+•	Rendimiento (Throughput): ~16.24 peticiones por segundo.
+•	Tasa de Error: 17.00% (34 de 200 peticiones fallaron).
+________________________________________
+2. Hallazgos Críticos
+Alta Tasa de Error (401 Unauthorized)
+El hallazgo más importante es el 17% de error. Al revisar el detalle del CSV, se observa que las fallas no son de conexión, sino de aserción lógica:
+•	Código de respuesta: 401 Unauthorized.
+•	Mensaje de error: Se esperaba un código (posiblemente un 200 o 201), pero se recibió un 401.
+•	Causa probable: Durante la prueba de carga, algunas credenciales fallaron.
+Análisis de Latencia y Estabilidad
+•	Dispersión: Hay una diferencia notable entre el mínimo (287 ms) y el máximo (1373 ms). Aunque el 90% de los usuarios recibe respuesta en menos de 361 ms, existen picos de más de 1.3 segundos que podrían afectar la experiencia del usuario final.
+•	Consistencia: La mediana (295 ms) está muy cerca del promedio (322 ms), lo que indica que, a excepción de los errores y los picos máximos, el sistema se comporta de manera estable bajo esta carga.
+________________________________________
+3. Conclusiones Técnicas (con data y configuración actual)
+1.	El sistema no cumple con:
+• Tasa de error aceptable, menor al 3% del total de peticiones
+Debido a que se está presentando una tasa de 17% esto excede el numero de fallos esperados  x<3%
+2.	El sistema cumple con:
+• El tiempo de respuesta permitido es de máximo 1,5 segundos.
+Aunque se presentan picos de 1.3 segundos el sistema esta por debajo del límite permitido
+
+3.	Eficiencia de red: Los tiempos de conexión (Connect) son bajos en la mayoría de los casos, lo que sugiere que la latencia de red no es el factor limitante.
+________________________________________
+4. Recomendaciones (Próximos Pasos)
+•	Error 401:  fakestoreapi.com podría mejorar los tiempos de respuesta en casos de credenciales no validas.
+•	Prueba de Stress: Se sugiere elevar el numero de peticiones hasta determinar el punto de quiebre del sistema, y trabajar con ello para determinar políticas de escalabilidad oportunas.
+

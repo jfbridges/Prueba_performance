@@ -1,0 +1,405 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1774133294737,451,Petición HTTP,201,Created,Grupo de Hilos 1-2,text,true,,891,236,2,2,https://fakestoreapi.com/auth/login,450,0,144
+1774133294331,849,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",772,234,2,2,https://fakestoreapi.com/auth/login,848,0,533
+1774133295191,299,Petición HTTP,201,Created,Grupo de Hilos 1-2,text,true,,901,242,3,3,https://fakestoreapi.com/auth/login,299,0,0
+1774133295191,300,Petición HTTP,201,Created,Grupo de Hilos 1-1,text,true,,890,236,3,3,https://fakestoreapi.com/auth/login,300,0,0
+1774133295227,460,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,888,237,3,3,https://fakestoreapi.com/auth/login,460,0,158
+1774133295491,295,Petición HTTP,201,Created,Grupo de Hilos 1-2,text,true,,896,238,4,4,https://fakestoreapi.com/auth/login,295,0,0
+1774133295498,296,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",774,234,4,4,https://fakestoreapi.com/auth/login,296,0,0
+1774133295687,298,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,899,236,4,4,https://fakestoreapi.com/auth/login,298,0,0
+1774133295787,306,Petición HTTP,201,Created,Grupo de Hilos 1-2,text,true,,898,236,4,4,https://fakestoreapi.com/auth/login,306,0,0
+1774133295795,300,Petición HTTP,201,Created,Grupo de Hilos 1-1,text,true,,890,237,4,4,https://fakestoreapi.com/auth/login,299,0,0
+1774133295716,446,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,897,242,4,4,https://fakestoreapi.com/auth/login,446,0,147
+1774133295986,298,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,900,238,5,5,https://fakestoreapi.com/auth/login,298,0,0
+1774133296097,295,Petición HTTP,201,Created,Grupo de Hilos 1-1,text,true,,895,236,5,5,https://fakestoreapi.com/auth/login,295,0,0
+1774133296097,295,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",778,234,5,5,https://fakestoreapi.com/auth/login,295,0,0
+1774133296164,293,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,907,242,5,5,https://fakestoreapi.com/auth/login,293,0,0
+1774133296286,298,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,890,237,5,5,https://fakestoreapi.com/auth/login,298,0,0
+1774133296216,448,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,898,236,5,5,https://fakestoreapi.com/auth/login,448,0,149
+1774133296394,307,Petición HTTP,201,Created,Grupo de Hilos 1-2,text,true,,896,238,5,5,https://fakestoreapi.com/auth/login,307,0,0
+1774133296396,305,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",774,234,5,5,https://fakestoreapi.com/auth/login,305,0,0
+1774133296458,296,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,903,236,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133296585,297,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,895,242,6,6,https://fakestoreapi.com/auth/login,297,0,0
+1774133296665,294,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,894,236,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133296702,297,Petición HTTP,201,Created,Grupo de Hilos 1-1,text,true,,898,238,6,6,https://fakestoreapi.com/auth/login,297,0,0
+1774133296702,300,Petición HTTP,201,Created,Grupo de Hilos 1-2,text,true,,892,237,6,6,https://fakestoreapi.com/auth/login,300,0,0
+1774133296756,293,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,897,236,6,6,https://fakestoreapi.com/auth/login,293,0,0
+1774133296718,453,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",774,234,6,6,https://fakestoreapi.com/auth/login,452,0,151
+1774133296884,301,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,903,242,6,6,https://fakestoreapi.com/auth/login,301,0,0
+1774133296960,296,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,892,236,7,7,https://fakestoreapi.com/auth/login,296,0,0
+1774133297000,298,Petición HTTP,201,Created,Grupo de Hilos 1-1,text,true,,898,237,7,7,https://fakestoreapi.com/auth/login,298,0,0
+1774133297003,295,Petición HTTP,201,Created,Grupo de Hilos 1-2,text,true,,896,238,7,7,https://fakestoreapi.com/auth/login,295,0,0
+1774133297053,294,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,7,7,https://fakestoreapi.com/auth/login,294,0,0
+1774133297172,296,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,891,236,7,7,https://fakestoreapi.com/auth/login,296,0,0
+1774133297186,298,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,901,242,7,7,https://fakestoreapi.com/auth/login,298,0,0
+1774133297258,295,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,896,237,7,7,https://fakestoreapi.com/auth/login,295,0,0
+1774133297299,297,Petición HTTP,201,Created,Grupo de Hilos 1-1,text,true,,904,238,7,7,https://fakestoreapi.com/auth/login,296,0,0
+1774133297301,311,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",774,234,7,7,https://fakestoreapi.com/auth/login,311,0,0
+1774133297348,291,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,899,236,7,7,https://fakestoreapi.com/auth/login,291,0,0
+1774133297215,452,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,892,236,7,7,https://fakestoreapi.com/auth/login,452,0,150
+1774133297469,296,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,901,242,8,8,https://fakestoreapi.com/auth/login,296,0,0
+1774133297485,298,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,898,236,8,8,https://fakestoreapi.com/auth/login,298,0,0
+1774133297554,295,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,892,237,8,8,https://fakestoreapi.com/auth/login,295,0,0
+1774133297597,296,Petición HTTP,201,Created,Grupo de Hilos 1-1,text,true,,910,238,8,8,https://fakestoreapi.com/auth/login,296,0,0
+1774133297615,295,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,7,7,https://fakestoreapi.com/auth/login,295,0,0
+1774133297641,292,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,897,236,6,6,https://fakestoreapi.com/auth/login,292,0,0
+1774133297668,300,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,901,242,6,6,https://fakestoreapi.com/auth/login,300,0,0
+1774133297766,295,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,904,237,6,6,https://fakestoreapi.com/auth/login,295,0,0
+1774133297784,298,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,898,238,6,6,https://fakestoreapi.com/auth/login,298,0,0
+1774133297853,294,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133297714,437,Petición HTTP,201,Created,Grupo de Hilos 1-8,text,true,,892,236,6,6,https://fakestoreapi.com/auth/login,437,0,138
+1774133297935,292,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,895,236,7,7,https://fakestoreapi.com/auth/login,292,0,0
+1774133297968,296,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,895,242,7,7,https://fakestoreapi.com/auth/login,296,0,0
+1774133298062,295,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,902,236,7,7,https://fakestoreapi.com/auth/login,295,0,0
+1774133298083,297,Petición HTTP,201,Created,Grupo de Hilos 1-3,text,true,,888,237,7,7,https://fakestoreapi.com/auth/login,297,0,0
+1774133298148,295,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,900,238,6,6,https://fakestoreapi.com/auth/login,295,0,0
+1774133298154,290,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,6,6,https://fakestoreapi.com/auth/login,290,0,0
+1774133298228,296,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,901,242,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133298265,294,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,892,236,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133298358,295,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,894,237,6,6,https://fakestoreapi.com/auth/login,295,0,0
+1774133298215,447,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,891,236,6,6,https://fakestoreapi.com/auth/login,447,0,148
+1774133298447,292,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",778,234,7,7,https://fakestoreapi.com/auth/login,292,0,0
+1774133298444,298,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,894,238,7,7,https://fakestoreapi.com/auth/login,298,0,0
+1774133298525,293,Petición HTTP,201,Created,Grupo de Hilos 1-4,text,true,,895,236,7,7,https://fakestoreapi.com/auth/login,292,0,0
+1774133298560,294,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,903,242,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133298655,299,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,896,236,6,6,https://fakestoreapi.com/auth/login,299,0,0
+1774133298663,307,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,896,237,6,6,https://fakestoreapi.com/auth/login,307,0,0
+1774133298743,293,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,897,236,6,6,https://fakestoreapi.com/auth/login,293,0,0
+1774133298743,294,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",774,234,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133298855,296,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,901,242,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133298714,440,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,902,238,6,6,https://fakestoreapi.com/auth/login,440,0,143
+1774133298955,297,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,890,236,7,7,https://fakestoreapi.com/auth/login,297,0,0
+1774133298971,296,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,896,237,7,7,https://fakestoreapi.com/auth/login,295,0,0
+1774133299037,292,Petición HTTP,201,Created,Grupo de Hilos 1-5,text,true,,900,238,7,7,https://fakestoreapi.com/auth/login,292,0,0
+1774133299038,294,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",774,234,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133299155,292,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,897,242,6,6,https://fakestoreapi.com/auth/login,292,0,0
+1774133299152,298,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,899,236,6,6,https://fakestoreapi.com/auth/login,298,0,0
+1774133299252,296,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,890,237,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133299267,299,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,898,238,6,6,https://fakestoreapi.com/auth/login,299,0,0
+1774133299334,295,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",790,234,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133299214,418,Petición HTTP,201,Created,Grupo de Hilos 1-11,text,true,,894,236,6,6,https://fakestoreapi.com/auth/login,418,0,123
+1774133299448,293,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,893,236,7,7,https://fakestoreapi.com/auth/login,293,0,0
+1774133299451,306,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,903,242,7,7,https://fakestoreapi.com/auth/login,306,0,0
+1774133299549,296,Petición HTTP,201,Created,Grupo de Hilos 1-6,text,true,,896,236,7,7,https://fakestoreapi.com/auth/login,296,0,0
+1774133299567,294,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,900,237,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133299630,298,Petición HTTP,201,Created,Grupo de Hilos 1-8,text,true,,896,238,6,6,https://fakestoreapi.com/auth/login,297,0,0
+1774133299635,293,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",770,234,6,6,https://fakestoreapi.com/auth/login,292,0,0
+1774133299742,296,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,905,242,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133299758,293,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,892,236,6,6,https://fakestoreapi.com/auth/login,293,0,0
+1774133299712,437,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,895,236,6,6,https://fakestoreapi.com/auth/login,437,0,139
+1774133299862,294,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,892,237,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133299928,290,Petición HTTP,201,Created,Grupo de Hilos 1-11,text,true,,900,238,6,6,https://fakestoreapi.com/auth/login,290,0,0
+1774133299929,289,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",780,234,6,6,https://fakestoreapi.com/auth/login,289,0,0
+1774133300039,292,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,891,236,7,7,https://fakestoreapi.com/auth/login,291,0,0
+1774133300052,293,Petición HTTP,201,Created,Grupo de Hilos 1-7,text,true,,901,242,7,7,https://fakestoreapi.com/auth/login,293,0,0
+1774133300150,297,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,896,236,6,6,https://fakestoreapi.com/auth/login,297,0,0
+1774133300157,299,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,896,237,6,6,https://fakestoreapi.com/auth/login,299,0,0
+1774133300219,288,Petición HTTP,201,Created,Grupo de Hilos 1-11,text,true,,896,238,6,6,https://fakestoreapi.com/auth/login,288,0,0
+1774133300221,293,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,6,6,https://fakestoreapi.com/auth/login,293,0,0
+1774133300332,293,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,909,242,6,6,https://fakestoreapi.com/auth/login,293,0,0
+1774133300226,429,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,899,236,6,6,https://fakestoreapi.com/auth/login,429,0,136
+1774133300448,299,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,896,236,7,7,https://fakestoreapi.com/auth/login,299,0,0
+1774133300457,300,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,894,237,7,7,https://fakestoreapi.com/auth/login,300,0,0
+1774133300508,303,Petición HTTP,201,Created,Grupo de Hilos 1-11,text,true,,894,238,7,7,https://fakestoreapi.com/auth/login,303,0,0
+1774133300517,294,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",774,234,7,7,https://fakestoreapi.com/auth/login,294,0,0
+1774133300626,293,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,891,236,6,6,https://fakestoreapi.com/auth/login,293,0,0
+1774133300656,289,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,901,242,6,6,https://fakestoreapi.com/auth/login,289,0,0
+1774133300748,296,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,904,237,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133300758,295,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,896,238,6,6,https://fakestoreapi.com/auth/login,295,0,0
+1774133300814,298,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-11,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,6,6,https://fakestoreapi.com/auth/login,298,0,0
+1774133300710,451,Petición HTTP,201,Created,Grupo de Hilos 1-14,text,true,,896,236,6,6,https://fakestoreapi.com/auth/login,451,0,148
+1774133300920,293,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,891,236,7,7,https://fakestoreapi.com/auth/login,293,0,0
+1774133300946,289,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,897,242,7,7,https://fakestoreapi.com/auth/login,289,0,0
+1774133301045,299,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,892,236,7,7,https://fakestoreapi.com/auth/login,298,0,0
+1774133301054,295,Petición HTTP,201,Created,Grupo de Hilos 1-9,text,true,,900,237,7,7,https://fakestoreapi.com/auth/login,295,0,0
+1774133301113,289,Petición HTTP,201,Created,Grupo de Hilos 1-11,text,true,,900,238,6,6,https://fakestoreapi.com/auth/login,289,0,0
+1774133301162,297,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,6,6,https://fakestoreapi.com/auth/login,297,0,0
+1774133301214,295,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,899,242,6,6,https://fakestoreapi.com/auth/login,295,0,0
+1774133301236,289,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,898,236,6,6,https://fakestoreapi.com/auth/login,289,0,0
+1774133301344,294,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,896,237,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133301210,441,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,895,236,6,6,https://fakestoreapi.com/auth/login,441,0,140
+1774133301402,288,Petición HTTP,201,Created,Grupo de Hilos 1-11,text,true,,902,238,6,6,https://fakestoreapi.com/auth/login,288,0,0
+1774133301461,296,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",778,234,7,7,https://fakestoreapi.com/auth/login,296,0,0
+1774133301509,293,Petición HTTP,201,Created,Grupo de Hilos 1-10,text,true,,891,236,7,7,https://fakestoreapi.com/auth/login,293,0,0
+1774133301526,289,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,899,242,6,6,https://fakestoreapi.com/auth/login,289,0,0
+1774133301639,295,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,896,236,6,6,https://fakestoreapi.com/auth/login,295,0,0
+1774133301651,298,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,896,237,6,6,https://fakestoreapi.com/auth/login,298,0,0
+1774133301691,290,Petición HTTP,201,Created,Grupo de Hilos 1-11,text,true,,896,238,6,6,https://fakestoreapi.com/auth/login,290,0,0
+1774133301758,298,Petición HTTP,201,Created,Grupo de Hilos 1-14,text,true,,893,236,6,6,https://fakestoreapi.com/auth/login,298,0,0
+1774133301817,292,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,903,242,6,6,https://fakestoreapi.com/auth/login,292,0,0
+1774133301711,424,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,6,6,https://fakestoreapi.com/auth/login,424,0,135
+1774133301934,299,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,890,236,7,7,https://fakestoreapi.com/auth/login,298,0,0
+1774133301949,294,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,890,237,7,7,https://fakestoreapi.com/auth/login,294,0,0
+1774133301981,288,Petición HTTP,201,Created,Grupo de Hilos 1-11,text,true,,896,238,7,7,https://fakestoreapi.com/auth/login,288,0,0
+1774133302057,297,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,6,6,https://fakestoreapi.com/auth/login,297,0,0
+1774133302109,288,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,891,236,6,6,https://fakestoreapi.com/auth/login,288,0,0
+1774133302135,298,Petición HTTP,201,Created,Grupo de Hilos 1-16,text,true,,895,242,6,6,https://fakestoreapi.com/auth/login,298,0,0
+1774133302233,299,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,890,237,6,6,https://fakestoreapi.com/auth/login,298,0,0
+1774133302244,308,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,898,238,6,6,https://fakestoreapi.com/auth/login,308,0,0
+1774133302210,427,Petición HTTP,201,Created,Grupo de Hilos 1-17,text,true,,894,236,6,6,https://fakestoreapi.com/auth/login,427,0,129
+1774133302356,296,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",778,234,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133302398,291,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,889,236,6,6,https://fakestoreapi.com/auth/login,291,0,0
+1774133302434,289,Petición HTTP,201,Created,Grupo de Hilos 1-16,text,true,,903,242,7,7,https://fakestoreapi.com/auth/login,289,0,0
+1774133302533,293,Petición HTTP,201,Created,Grupo de Hilos 1-12,text,true,,892,236,7,7,https://fakestoreapi.com/auth/login,293,0,0
+1774133302552,296,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,892,237,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133302638,290,Petición HTTP,201,Created,Grupo de Hilos 1-17,text,true,,900,238,6,6,https://fakestoreapi.com/auth/login,290,0,0
+1774133302655,299,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",772,234,6,6,https://fakestoreapi.com/auth/login,299,0,0
+1774133302689,291,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,897,236,6,6,https://fakestoreapi.com/auth/login,291,0,0
+1774133302724,290,Petición HTTP,201,Created,Grupo de Hilos 1-16,text,true,,898,236,6,6,https://fakestoreapi.com/auth/login,290,0,0
+1774133302849,293,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,892,237,6,6,https://fakestoreapi.com/auth/login,293,0,0
+1774133302711,432,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,895,242,6,6,https://fakestoreapi.com/auth/login,432,0,138
+1774133302929,295,Petición HTTP,201,Created,Grupo de Hilos 1-17,text,true,,896,238,7,7,https://fakestoreapi.com/auth/login,295,0,0
+1774133302957,296,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,7,7,https://fakestoreapi.com/auth/login,296,0,0
+1774133302981,289,Petición HTTP,201,Created,Grupo de Hilos 1-13,text,true,,893,236,7,7,https://fakestoreapi.com/auth/login,289,0,0
+1774133303015,294,Petición HTTP,201,Created,Grupo de Hilos 1-16,text,true,,901,242,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133303144,295,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,890,237,6,6,https://fakestoreapi.com/auth/login,295,0,0
+1774133303143,296,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,896,236,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133303226,291,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",772,234,6,6,https://fakestoreapi.com/auth/login,291,0,0
+1774133303253,300,Petición HTTP,201,Created,Grupo de Hilos 1-14,text,true,,891,236,6,6,https://fakestoreapi.com/auth/login,300,0,0
+1774133303309,289,Petición HTTP,201,Created,Grupo de Hilos 1-16,text,true,,895,242,6,6,https://fakestoreapi.com/auth/login,289,0,0
+1774133303206,438,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,902,238,6,6,https://fakestoreapi.com/auth/login,438,0,141
+1774133303440,303,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,898,237,7,7,https://fakestoreapi.com/auth/login,303,0,0
+1774133303440,306,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,892,236,7,7,https://fakestoreapi.com/auth/login,306,0,0
+1774133303518,324,Petición HTTP,201,Created,Grupo de Hilos 1-17,text,true,,904,238,7,7,https://fakestoreapi.com/auth/login,324,0,0
+1774133303556,299,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-14,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",776,234,7,7,https://fakestoreapi.com/auth/login,299,0,0
+1774133303599,293,Petición HTTP,201,Created,Grupo de Hilos 1-16,text,true,,899,236,6,6,https://fakestoreapi.com/auth/login,293,0,0
+1774133303645,296,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,895,242,6,6,https://fakestoreapi.com/auth/login,296,0,0
+1774133303744,292,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,896,237,6,6,https://fakestoreapi.com/auth/login,292,0,0
+1774133303747,294,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,904,238,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133303846,291,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-17,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",780,234,6,6,https://fakestoreapi.com/auth/login,291,0,0
+1774133303706,440,Petición HTTP,201,Created,Grupo de Hilos 1-20,text,true,,890,236,6,6,https://fakestoreapi.com/auth/login,440,0,143
+1774133303893,289,Petición HTTP,201,Created,Grupo de Hilos 1-16,text,true,,897,236,6,6,https://fakestoreapi.com/auth/login,289,0,0
+1774133303941,294,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,899,242,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133304037,294,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,898,236,6,6,https://fakestoreapi.com/auth/login,294,0,0
+1774133304042,299,Petición HTTP,201,Created,Grupo de Hilos 1-15,text,true,,894,237,6,6,https://fakestoreapi.com/auth/login,299,0,0
+1774133304138,290,Petición HTTP,201,Created,Grupo de Hilos 1-17,text,true,,896,238,5,5,https://fakestoreapi.com/auth/login,290,0,0
+1774133304149,295,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",774,234,5,5,https://fakestoreapi.com/auth/login,295,0,0
+1774133304183,306,Petición HTTP,201,Created,Grupo de Hilos 1-16,text,true,,895,236,5,5,https://fakestoreapi.com/auth/login,306,0,0
+1774133304236,295,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,897,242,5,5,https://fakestoreapi.com/auth/login,295,0,0
+1774133304333,291,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,896,236,5,5,https://fakestoreapi.com/auth/login,290,0,0
+1774133304430,291,Petición HTTP,201,Created,Grupo de Hilos 1-17,text,true,,890,237,5,5,https://fakestoreapi.com/auth/login,291,0,0
+1774133304446,299,Petición HTTP,201,Created,Grupo de Hilos 1-20,text,true,,898,238,5,5,https://fakestoreapi.com/auth/login,299,0,0
+1774133304493,290,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",778,234,5,5,https://fakestoreapi.com/auth/login,290,0,0
+1774133304533,293,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,893,236,4,4,https://fakestoreapi.com/auth/login,293,0,0
+1774133304624,292,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,901,242,4,4,https://fakestoreapi.com/auth/login,292,0,0
+1774133304722,292,Petición HTTP,201,Created,Grupo de Hilos 1-17,text,true,,892,236,4,4,https://fakestoreapi.com/auth/login,292,0,0
+1774133304746,307,Petición HTTP,201,Created,Grupo de Hilos 1-20,text,true,,888,237,4,4,https://fakestoreapi.com/auth/login,307,0,0
+1774133304827,294,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,898,238,4,4,https://fakestoreapi.com/auth/login,294,0,0
+1774133304917,295,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-18,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",770,234,4,4,https://fakestoreapi.com/auth/login,295,0,0
+1774133305015,290,Petición HTTP,201,Created,Grupo de Hilos 1-17,text,true,,895,236,4,4,https://fakestoreapi.com/auth/login,290,0,0
+1774133305054,296,Petición HTTP,201,Created,Grupo de Hilos 1-20,text,true,,901,242,3,3,https://fakestoreapi.com/auth/login,296,0,0
+1774133305122,294,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,894,236,3,3,https://fakestoreapi.com/auth/login,294,0,0
+1774133305213,293,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,902,237,3,3,https://fakestoreapi.com/auth/login,293,0,0
+1774133305351,296,Petición HTTP,201,Created,Grupo de Hilos 1-20,text,true,,896,238,3,3,https://fakestoreapi.com/auth/login,295,0,0
+1774133305419,298,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-19,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",784,234,3,3,https://fakestoreapi.com/auth/login,298,0,0
+1774133305507,296,Petición HTTP,201,Created,Grupo de Hilos 1-18,text,true,,897,236,3,3,https://fakestoreapi.com/auth/login,296,0,0
+1774133305648,299,Petición HTTP,201,Created,Grupo de Hilos 1-20,text,true,,899,242,2,2,https://fakestoreapi.com/auth/login,299,0,0
+1774133305718,295,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,896,236,2,2,https://fakestoreapi.com/auth/login,295,0,0
+1774133305948,308,Petición HTTP,201,Created,Grupo de Hilos 1-20,text,true,,896,237,2,2,https://fakestoreapi.com/auth/login,308,0,0
+1774133306014,295,Petición HTTP,201,Created,Grupo de Hilos 1-19,text,true,,900,238,2,2,https://fakestoreapi.com/auth/login,295,0,0
+1774133306259,296,Petición HTTP,401,Unauthorized,Grupo de Hilos 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[4]]]01
+
+****** comparison: [[[2]]]01
+
+/",780,234,1,1,https://fakestoreapi.com/auth/login,296,0,0
+1774133306556,296,Petición HTTP,201,Created,Grupo de Hilos 1-20,text,true,,897,236,1,1,https://fakestoreapi.com/auth/login,296,0,0

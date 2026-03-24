@@ -1,0 +1,6 @@
+curl --location --max-time 60 'https://fakestoreapi.com/auth/login' ^
+--header 'Content-Type: application/json' ^
+--data '{
+  "username": "user",
+  "password": "passwd"
+}'
